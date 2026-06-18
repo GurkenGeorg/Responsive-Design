@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Hearts Ramen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#top" class="header-left">
+            <img src="pics/chrome hearts plus.png" class="cross" alt="Cross">
+        </a>
+
+        <a href="#top" class="header-center">
+            <img src="pics/BANNER transparent.png" class="logo desktop-logo" alt="Chrome Hearts">
+            <span class="mobile-logo">SILVER RAMEN</span>
+        </a>
+
+        <button class="account" id="bagButton" type="button">
+            BAG <span id="bagCount">0</span>
+        </button>
+    </header>
+
+    <div class="bag-overlay" id="bagOverlay"></div>
+
+    <aside class="bag-panel" id="bagPanel">
+        <div class="bag-header">
+            <h2>BAG</h2>
+            <button class="bag-close" id="bagClose" type="button">×</button>
+        </div>
+
+        <div class="bag-items" id="bagItems"></div>
+
+        <div class="bag-empty" id="bagEmpty">
+            Your bag is empty.
+        </div>
+
+        <div class="bag-bottom">
+            <div class="bag-total">
+                <span>TOTAL</span>
+                <strong id="bagTotal">€0.00</strong>
+            </div>
+
+            <button class="checkout-btn" type="button">CHECKOUT</button>
+        </div>
+    </aside>
+
+    <div id="homeView">
+
+        <section class="hero" id="top">
+            <div class="hero-text">
+                <h1>SILVER RAMEN</h1>
+
+                <p>
+                    Introducing Chrome Hearts Instant Ramen.<br>
+                    Three exclusive flavors. One limited drop.<br>
+                    Crafted for those who choose by taste.
+                </p>
+
+                <a href="#shop" class="hero-button">DISCOVER THE DROP</a>
+            </div>
+
+            <div class="limited-drop">
+                <div class="line"></div>
+                <span>LIMITED DROP</span>
+                <span>ONLY ONCE. NEVER AGAIN.</span>
+            </div>
+        </section>
+
+        <section class="divider">
+            <img src="pics/devider.jpeg" alt="Divider">
+        </section>
+
+        <section class="edition-preview-section">
+            <div class="edition-preview-image">
+                <img src="pics/m.png" alt="Men's Edition">
+            </div>
+
+            <div class="edition-preview-image">
+                <img src="pics/w.png" alt="Women's Edition">
+            </div>
+
+            <div class="edition-preview-image">
+                <img src="pics/c.png" alt="Collector's Edition">
+            </div>
+        </section>
+
+        <section class="divider shop-divider">
+            <img src="pics/devider.jpeg" alt="Divider">
+        </section>
+
+        <main class="content-bg" id="shop">
+
+            <section class="edition-shop-section">
+
+                <div class="section-title">
+                    <h2>CHOOSE BY TASTE</h2>
+                    <p>
+                        Each edition speaks to a different taste and lifestyle:
+                        bold and masculine, soft and elegant, or rare and collectible.
+                    </p>
+                </div>
+
+                <div class="edition-grid">
+
+                    <div class="edition-card men-card">
+                        <div class="edition-image">
+                            <img src="pics/cup me.png" alt="Men's Edition">
+
+                            <div class="image-badge men-badge">
+                                MEN'S EDITION
+                            </div>
+                        </div>
+
+                        <div class="edition-content">
+                            <span class="edition-number">01</span>
+
+                            <div class="audience-row">
+                                <span class="audience-label men-label">FOR MEN</span>
+                                <span class="taste-label-small">THE BOLD TASTE</span>
+                            </div>
+
+                            <h3>BLACK GARLIC CHILI</h3>
+
+                            <div class="flavor-words">
+                                <span>Bold</span>
+                                <span>Spicy</span>
+                                <span>Intense</span>
+                            </div>
+
+                            <p>
+                                A dark, spicy and powerful flavor made for a masculine taste direction.
+                                Black garlic, chili and deep miso create an intense ramen experience.
+                            </p>
+
+                            <div class="edition-details">
+                                <span>Designed for masculine flavor lovers</span>
+                                <span>Includes silver chain</span>
+                                <span>Dark garlic & chili profile</span>
+                            </div>
+
+                            <div class="edition-bottom">
+                                <span class="price">€69.00</span>
+                                <button class="discover-btn detail-open" data-target="menDetail" type="button">
+                                    DISCOVER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edition-card women-card">
+                        <div class="edition-image">
+                            <img src="pics/cup wo.png" alt="Women's Edition">
+
+                            <div class="image-badge women-badge">
+                                WOMEN'S EDITION
+                            </div>
+                        </div>
+
+                        <div class="edition-content">
+                            <span class="edition-number">02</span>
+
+                            <div class="audience-row">
+                                <span class="audience-label women-label">FOR WOMEN</span>
+                                <span class="taste-label-small">THE SMOOTH TASTE</span>
+                            </div>
+
+                            <h3>PINK PEPPER CREAM</h3>
+
+                            <div class="flavor-words">
+                                <span>Soft</span>
+                                <span>Creamy</span>
+                                <span>Elegant</span>
+                            </div>
+
+                            <p>
+                                A soft, creamy and elegant flavor made for a feminine taste direction.
+                                Pink pepper, garlic cream and smooth miso create a refined ramen experience.
+                            </p>
+
+                            <div class="edition-details">
+                                <span>Designed for feminine flavor lovers</span>
+                                <span>Includes silver earrings</span>
+                                <span>Soft pepper & cream profile</span>
+                            </div>
+
+                            <div class="edition-bottom">
+                                <span class="price">€69.00</span>
+                                <button class="discover-btn detail-open" data-target="womenDetail" type="button">
+                                    DISCOVER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edition-card collector-card">
+                        <div class="edition-image">
+                            <img src="pics/collector cup.png" alt="Collector's Edition">
+
+                            <div class="image-badge collector-badge">
+                                COLLECTOR'S EDITION
+                            </div>
+                        </div>
+
+                        <div class="edition-content">
+                            <span class="edition-number">03</span>
+
+                            <div class="audience-row">
+                                <span class="audience-label collector-label">FOR COLLECTORS</span>
+                                <span class="taste-label-small">THE RARE TASTE</span>
+                            </div>
+
+                            <h3>SILVER TRUFFLE MISO</h3>
+
+                            <div class="flavor-words">
+                                <span>Rare</span>
+                                <span>Premium</span>
+                                <span>Luxurious</span>
+                            </div>
+
+                            <p>
+                                A rare and luxurious flavor made for collectors.
+                                Truffle, deep miso and rich umami create the most premium ramen experience.
+                            </p>
+
+                            <div class="edition-details">
+                                <span>Designed for collectors</span>
+                                <span>Solid silver-inspired cup</span>
+                                <span>Truffle & miso profile</span>
+                            </div>
+
+                            <div class="edition-bottom">
+                                <span class="price">€249.00</span>
+                                <button class="discover-btn detail-open" data-target="collectorDetail" type="button">
+                                    DISCOVER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- DESKTOP NUTRITION SLIDER -->
+
+            <section class="nutrition-section nutrition-desktop-section" id="nutrition">
+
+                <div class="section-title nutrition-title">
+                    <h2>INGREDIENTS + NUTRITION</h2>
+                    <p>
+                        Each edition has its own ingredient composition and nutritional profile.
+                    </p>
+                </div>
+
+                <div class="nutrition-slider">
+
+                    <button class="nutrition-btn prev" type="button" id="nutritionPrevBtn">&#10094;</button>
+
+                    <div class="nutrition-window">
+                        <div class="nutrition-track" id="nutritionSliderTrack">
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu men.png" alt="Black Garlic Chili Ingredients and Nutrition">
+                            </article>
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu wom.png" alt="Pink Pepper Cream Ingredients and Nutrition">
+                            </article>
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu coll.png" alt="Silver Truffle Miso Ingredients and Nutrition">
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <button class="nutrition-btn next" type="button" id="nutritionNextBtn">&#10095;</button>
+
+                </div>
+
+                <div class="nutrition-progress">
+                    <div class="nutrition-progress-fill" id="nutritionProgressFill"></div>
+                </div>
+
+                <div class="nutrition-dots" id="nutritionSliderDots"></div>
+
+            </section>
+
+            <!-- MOBILE NUTRITION SLIDER -->
+
+            <section class="nutrition-section nutrition-mobile-section">
+
+                <div class="section-title nutrition-title">
+                    <h2>INGREDIENTS + NUTRITION</h2>
+                    <p>
+                        Each edition has its own ingredient composition and nutritional profile.
+                    </p>
+                </div>
+
+                <div class="nutrition-slider mobile-nutrition-slider">
+
+                    <button class="nutrition-btn prev" type="button" id="nutritionMobilePrevBtn">&#10094;</button>
+
+                    <div class="nutrition-window">
+                        <div class="nutrition-track" id="nutritionMobileSliderTrack">
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu men hochk.PNG" alt="Black Garlic Chili Ingredients and Nutrition Mobile">
+                            </article>
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu wo hochk.PNG" alt="Pink Pepper Cream Ingredients and Nutrition Mobile">
+                            </article>
+
+                            <article class="nutrition-slide nutrition-image-slide">
+                                <img src="pics/nu coll hochk.PNG" alt="Silver Truffle Miso Ingredients and Nutrition Mobile">
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <button class="nutrition-btn next" type="button" id="nutritionMobileNextBtn">&#10095;</button>
+
+                </div>
+
+                <div class="nutrition-progress">
+                    <div class="nutrition-progress-fill" id="nutritionMobileProgressFill"></div>
+                </div>
+
+                <div class="nutrition-dots" id="nutritionMobileSliderDots"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div id="detailView">
+
+        <section id="menDetail" class="product-detail-section">
+            <button class="back-link detail-back" type="button">← BACK TO DROP</button>
+
+            <section class="detail-hero">
+                <div class="detail-gallery">
+                    <div class="detail-main-image">
+                        <img src="pics/cup me.png" alt="Men's Edition Detail">
+                    </div>
+
+                    <div class="detail-thumbs">
+                        <button class="detail-thumb active" data-image="pics/shot 4.png" type="button">
+                            <img src="pics/shot 4.png" alt="Men's Edition Cup">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/shot 6.png" type="button">
+                            <img src="pics/shot 6.png" alt="Men's Edition Detail">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/m.png" type="button">
+                            <img src="pics/m.png" alt="Men's Edition Product">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="detail-info">
+                    <span class="detail-label">01 / MEN'S EDITION / THE BOLD TASTE</span>
+
+                    <h1>BLACK GARLIC CHILI</h1>
+
+                    <p>
+                        A dark, spicy and powerful flavor made for a masculine taste direction.
+                        Black garlic, chili and deep miso create an intense ramen experience.
+                    </p>
+
+                    <div class="detail-tags">
+                        <span>For men</span>
+                        <span>Bold taste</span>
+                        <span>Spicy flavor</span>
+                        <span>Silver chain included</span>
+                    </div>
+
+                    <div class="detail-price-row">
+                        <span>€69.00</span>
+
+                        <button
+                            class="discover-btn dark buy-btn"
+                            type="button"
+                            data-id="mens-edition"
+                            data-name="Men's Edition"
+                            data-flavor="Black Garlic Chili"
+                            data-price="69"
+                            data-image="pics/cup me.png">
+                            BUY
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="detail-extra">
+                <div class="detail-box">
+                    <h2>TASTE TARGET</h2>
+                    <p>Made for bold, spicy and masculine flavor lovers.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>INGREDIENTS</h2>
+                    <p>Ramen noodles, black garlic oil, chili miso broth, roasted garlic, chili crisp, spring onions and shiitake mushroom.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>NUTRITION</h2>
+                    <p>540 kcal · 22 g fat · 68 g carbs · 15 g protein · 5 g sugar · 3.9 g salt</p>
+                </div>
+            </section>
+        </section>
+
+        <section id="womenDetail" class="product-detail-section">
+            <button class="back-link detail-back" type="button">← BACK TO DROP</button>
+
+            <section class="detail-hero">
+                <div class="detail-gallery">
+                    <div class="detail-main-image">
+                        <img src="pics/cup wo.png" alt="Women's Edition Detail">
+                    </div>
+
+                    <div class="detail-thumbs">
+                        <button class="detail-thumb active" data-image="pics/shot 5.png" type="button">
+                            <img src="pics/shot 5.png" alt="Women's Edition Cup">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/shot 7.png" type="button">
+                            <img src="pics/shot 7.png" alt="Women's Edition Detail">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/w.png" type="button">
+                            <img src="pics/w.png" alt="Women's Edition Product">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="detail-info">
+                    <span class="detail-label">02 / WOMEN'S EDITION / THE SMOOTH TASTE</span>
+
+                    <h1>PINK PEPPER CREAM</h1>
+
+                    <p>
+                        A soft, creamy and elegant flavor made for a feminine taste direction.
+                        Pink pepper, garlic cream and smooth miso create a refined ramen experience.
+                    </p>
+
+                    <div class="detail-tags">
+                        <span>For women</span>
+                        <span>Smooth taste</span>
+                        <span>Creamy flavor</span>
+                        <span>Silver earrings included</span>
+                    </div>
+
+                    <div class="detail-price-row">
+                        <span>€69.00</span>
+
+                        <button
+                            class="discover-btn dark buy-btn"
+                            type="button"
+                            data-id="womens-edition"
+                            data-name="Women's Edition"
+                            data-flavor="Pink Pepper Cream"
+                            data-price="69"
+                            data-image="pics/cup wo.png">
+                            BUY
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="detail-extra">
+                <div class="detail-box">
+                    <h2>TASTE TARGET</h2>
+                    <p>Made for soft, creamy and feminine flavor lovers.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>INGREDIENTS</h2>
+                    <p>Ramen noodles, creamy miso broth, pink pepper, garlic cream, sesame, spring onions and light chili oil.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>NUTRITION</h2>
+                    <p>520 kcal · 20 g fat · 64 g carbs · 14 g protein · 6 g sugar · 3.5 g salt</p>
+                </div>
+            </section>
+        </section>
+
+        <section id="collectorDetail" class="product-detail-section">
+            <button class="back-link detail-back" type="button">← BACK TO DROP</button>
+
+            <section class="detail-hero">
+                <div class="detail-gallery">
+                    <div class="detail-main-image">
+                        <img src="pics/collector cup.png" alt="Collector's Edition Detail">
+                    </div>
+
+                    <div class="detail-thumbs">
+                        <button class="detail-thumb active" data-image="pics/shot 1.png" type="button">
+                            <img src="pics/shot 1.png" alt="Collector Cup">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/shot 2.png" type="button">
+                            <img src="pics/shot 2.png" alt="Collector Detail">
+                        </button>
+
+                        <button class="detail-thumb" data-image="pics/shot 3.png" type="button">
+                            <img src="pics/shot 3.png" alt="Collector Detail">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="detail-info">
+                    <span class="detail-label">03 / COLLECTOR'S EDITION / THE RARE TASTE</span>
+
+                    <h1>SILVER TRUFFLE MISO</h1>
+
+                    <p>
+                        A rare and luxurious flavor made for collectors.
+                        Truffle, deep miso and rich umami create the most premium ramen experience.
+                    </p>
+
+                    <div class="detail-tags">
+                        <span>For collectors</span>
+                        <span>Rare taste</span>
+                        <span>Premium flavor</span>
+                        <span>Solid silver-inspired cup</span>
+                    </div>
+
+                    <div class="detail-price-row">
+                        <span>€249.00</span>
+
+                        <button
+                            class="discover-btn dark buy-btn"
+                            type="button"
+                            data-id="collectors-edition"
+                            data-name="Collector's Edition"
+                            data-flavor="Silver Truffle Miso"
+                            data-price="249"
+                            data-image="pics/collector cup.png">
+                            BUY
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="detail-extra">
+                <div class="detail-box">
+                    <h2>TASTE TARGET</h2>
+                    <p>Made for collectors and premium taste seekers.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>INGREDIENTS</h2>
+                    <p>Ramen noodles, silver truffle miso broth, black truffle oil, shiitake mushroom, sesame oil, spring onions and chili finish.</p>
+                </div>
+
+                <div class="detail-box">
+                    <h2>NUTRITION</h2>
+                    <p>560 kcal · 24 g fat · 66 g carbs · 16 g protein · 4 g sugar · 4.1 g salt</p>
+                </div>
+            </section>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-line"></div>
+
+            <div class="footer-main">
+
+                <div class="footer-logo-area">
+                    <img src="pics/logo chrome.svg" class="footer-left-logo" alt="Chrome Hearts Logo">
+                </div>
+
+                <nav class="footer-nav">
+                    <a href="#">TERMS</a>
+                    <a href="#">CA SUPPLY CHAIN ACT</a>
+                    <a href="#">PRIVACY</a>
+                    <a href="#">GENERAL</a>
+                    <a href="#">CONTACT</a>
+                </nav>
+
+                <div class="footer-language">
+                    <span>DE</span>
+
+                    <div class="germany-flag">
+                        <div class="flag-black"></div>
+                        <div class="flag-red"></div>
+                        <div class="flag-gold"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-copy">
+                © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
