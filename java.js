@@ -297,6 +297,50 @@ document.addEventListener("DOMContentLoaded", function(){
         updateSlider();
     }
 
+    function createApprovedSlider(){
+        const approvedWindow = document.getElementById("approvedWindow");
+        const prevBtn = document.getElementById("approvedPrevBtn");
+        const nextBtn = document.getElementById("approvedNextBtn");
+
+        if(!approvedWindow || !prevBtn || !nextBtn){
+            return;
+        }
+
+        function getSlideWidth(){
+            const slide = approvedWindow.querySelector(".approved-slide");
+
+            if(!slide){
+                return approvedWindow.clientWidth;
+            }
+
+            return slide.getBoundingClientRect().width;
+        }
+
+        nextBtn.addEventListener("click", function(){
+            approvedWindow.scrollBy({
+                left: getSlideWidth(),
+                behavior: "smooth"
+            });
+        });
+
+        prevBtn.addEventListener("click", function(){
+            approvedWindow.scrollBy({
+                left: -getSlideWidth(),
+                behavior: "smooth"
+            });
+        });
+
+        approvedWindow.addEventListener("wheel", function(event){
+            if(Math.abs(event.deltaY) > Math.abs(event.deltaX)){
+                event.preventDefault();
+
+                approvedWindow.scrollLeft += event.deltaY;
+            }
+        }, {
+            passive: false
+        });
+    }
+
     function createDetailGallery(){
         const detailSections = document.querySelectorAll(".product-detail-section");
 
@@ -432,6 +476,8 @@ document.addEventListener("DOMContentLoaded", function(){
         "nutritionMobileSliderDots",
         "nutritionMobileProgressFill"
     );
+
+    createApprovedSlider();
 
     createDetailGallery();
     renderBag();
